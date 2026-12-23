@@ -555,34 +555,6 @@ body {
   line-height: 1.6;
 }
 
-/* ── Stack ── */
-
-.container .stack-groups {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
-.container .stack-group {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.container .stack-category {
-  font-size: 10px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--secondary);
-}
-
-.container .stack-pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-}
-
 /* ── Timeline nav ── */
 
 .timeline-nav {

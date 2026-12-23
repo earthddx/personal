@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import "./App.css";
 import pinnedRepos from "./data/pinnedRepos.json";
-import { engineer, experience, stack, usefulLinks, pipeline } from "./constants";
+import { engineer, experience, usefulLinks, pipeline } from "./constants";
 
 function App() {
   const [theme, setTheme] = useState(() => {
@@ -20,7 +20,7 @@ function App() {
   }, [theme]);
 
   useEffect(() => {
-    const sections = ["experience", "projects", "stack", "links"];
+    const sections = ["experience", "projects", "links"];
     let cooldown = false;
     const handleWheel = (e) => {
       if (window.innerWidth <= 640) return;
@@ -192,23 +192,6 @@ function App() {
               </div>
             </div>
           )}
-          {activeSection === "stack" && (
-            <div className="section-view">
-              <div className="section-label">Stack</div>
-              <div className="stack-groups">
-                {stack.map(({ category, color, items }) => (
-                  <div key={category} className="stack-group" style={{ "--category-color": color }}>
-                    <span className="stack-category">{category}</span>
-                    <div className="stack-pills">
-                      {items.map((item) => (
-                        <span key={item} className="skill-pill">{item}</span>
-                      ))}
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          )}
           {activeSection === "links" && (
             <div className="section-view">
               <div className="section-label">Useful Links</div>
@@ -237,7 +220,6 @@ function App() {
           {[
             { id: "experience", label: "Experience" },
             { id: "projects", label: "Projects" },
-            { id: "stack", label: "Stack" },
             { id: "links", label: "Links" },
           ].map(({ id, label }) => (
             <button
